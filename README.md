@@ -23,7 +23,7 @@
 
   <!-- GitHub Contribution Streak -->
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=jamolkhon06&theme=gruvbox&hide_border=true"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=JamolkhonMallaev&theme=gruvbox&hide_border=true"
     alt="GitHub Streak Stats"
     width="55%"
   />
@@ -32,7 +32,7 @@
 
   <!-- Most Used Languages -->
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jamolkhon06&layout=compact&theme=gruvbox&hide_border=true&langs_count=8"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=JamolkhonMallaev&layout=compact&theme=gruvbox&hide_border=true&langs_count=8"
     alt="Most Used Languages"
     width="40%"
   />
