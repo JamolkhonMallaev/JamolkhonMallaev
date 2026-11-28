@@ -1,26 +1,40 @@
- <div align="center">
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:080E1C,45:142B52,100:2563EB&text=JAMOLKHON&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20BUILDING%20DIGITAL%20EXPERIENCES&descSize=14&descAlignY=58&animation=fadeIn" alt="Jamolkhon - Full Stack Developer" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&lines=Turning+ideas+into+digital+products.;Building+modern+web+applications.;Designing+scalable+backend+systems.;Always+learning.+Always+building." alt="Typing SVG" />
-
-<br/><br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=F97316&height=140&section=header&text=jamolkhon&fontColor=1B1B1F&fontSize=56&fontAlignY=55" alt="Jamolkhon - Full Stack Developer" />
 
 <a href="https://github.com/JamolkhonMallaev">
-<img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=700&lines=Full-stack+developer;Turning+ideas+into+digital+products.;Building+modern+web+applications.;Designing+scalable+backend+systems.;Always+learning.+Always+building." alt="Typing SVG" />
+</a>
+
+</div>
+
+<br />
+
+```bash
+~ $ whoami
+jamolkhon — full-stack developer
+
+~ $ cat where.txt
+🇺🇿 Uzbekistan  →  📍 Busan, South Korea
+
+~ $ cat school.txt
+🎓 Dong-eui University
+
+~ $ echo $MOTTO
+Always learning. Always building. ▌
+```
+
+<div align="center">
+
+<a href="https://github.com/JamolkhonMallaev">
+<img src="https://img.shields.io/badge/GitHub-Profile-1B1B1F?style=for-the-badge&logo=github&logoColor=F97316" alt="GitHub" />
 </a>
 <a href="https://portfolio-by-jamolkhon-1.netlify.app">
-<img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Portfolio-Visit-F97316?style=for-the-badge&logo=vercel&logoColor=1B1B1F" alt="Portfolio" />
 </a>
-<a href="[https://www.linkedin.com/](https://www.linkedin.com/in/jamolxon-mallayev-a66966358/)">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.linkedin.com/in/jamolxon-mallayev-a66966358/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-1B1B1F?style=for-the-badge&logo=linkedin&logoColor=F97316" alt="LinkedIn" />
 </a>
-
-<br/><br/>
-
-**🇺🇿 Uzbekistan &nbsp; · &nbsp; 📍 Busan, South Korea &nbsp; · &nbsp; 🎓 Dong-eui University**
 
 </div>
 
