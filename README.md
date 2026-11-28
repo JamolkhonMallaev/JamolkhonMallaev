@@ -30,7 +30,7 @@
 
 <img align="right" width="200" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Developer coding animation" />
 
-Hey! I'm **Jamolkhon**, a Full-Stack Developer and Business Administration student at Dong-eui University in South Korea.
+Hey! I'm **Jamolkhon Mallaev**, a Full-Stack Developer and Business Administration student at Dong-eui University in South Korea.
 
 I enjoy transforming ideas into functional, scalable, and visually engaging digital products.
 
@@ -55,7 +55,7 @@ A selection of projects where I combine engineering, creativity, and practical p
 
 <h3>🌐 BUSA</h3>
 
-<img width="100%" src="https://image.thum.io/get/width/900/crop/600/https://busa-uzb.netlify.app/" alt="BUSA website preview"/>
+<img width="100%" src="https://image.thum.io/get/width/900/crop/600/https://busauzb.netlify.app/" alt="BUSA website preview"/>
 
 **Busan Uzbek Student Association**
 
@@ -66,7 +66,7 @@ A community platform designed to connect Uzbek students in Busan, South Korea.
 - GSAP
 - Responsive UI
 
-<a href="https://busa-uzb.netlify.app/">↗ Live Demo</a>
+<a href="https://busauzb.netlify.app/">↗ Live Demo</a>
 
 </td>
 <td width="50%">
@@ -94,7 +94,7 @@ A furniture shopping platform focused on elegant product presentation and a func
 
 <h3>🎬 Xora</h3>
 
-<img width="100%" src="https://image.thum.io/get/width/900/crop/600/https://xora-website-by-jamolkhon-1.netlify.app/" alt="Xora website preview"/>
+<img width="100%" src="https://image.thum.io/get/width/900/crop/600/https://xora-website-by-jamolkhon.netlify.app/" alt="Xora website preview"/>
 
 **AI Video Editing Platform UI**
 
@@ -105,7 +105,7 @@ A modern landing page inspired by next-generation AI-powered creative tools.
 - Vite
 - Responsive design
 
-<a href="https://xora-website-by-jamolkhon-1.netlify.app/">↗ Live Demo</a>
+<a href="https://xora-website-by-jamolkhon.netlify.app/">↗ Live Demo</a>
 
 </td>
 <td width="50%">
