@@ -123,29 +123,33 @@ My interests go beyond frontend development. I particularly enjoy designing back
 ---
 
 ## 🛠️ Technology Stack
-
+ 
 Technologies and tools I use to design, develop, and deploy applications.
-
+ 
 <div align="center">
-
 ### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,tailwind,bootstrap,redux&theme=dark" />
-
+ 
+<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,tailwind,bootstrap,materialui,redux&theme=dark" alt="html,css,sass,js,ts,react,nextjs,tailwind,bootstrap,materialui,redux" />
 ### Backend Development
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django&theme=dark" />
-
+ 
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,flask,fastapi&theme=dark" alt="nodejs,express,nestjs,python,django,flask,fastapi" />
 ### Databases
-
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,oracle&theme=dark" />
-
+ 
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,oracle&theme=dark" alt="mongodb,postgres,mysql,oracle" />
+### DevOps Engineering
+ 
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,bash,grafana&theme=dark" alt="docker,kubernetes,linux,nginx,bash,grafana" />
+<img src="https://img.shields.io/badge/Apache-1B1B1F?style=for-the-badge&logo=apache&logoColor=F97316" alt="Apache" /> <img src="https://img.shields.io/badge/PM2-1B1B1F?style=for-the-badge&logo=pm2&logoColor=F97316" alt="PM2" />
+ 
+### AI Engineering
+ 
+<img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" alt="pytorch,opencv" />
+<img src="https://img.shields.io/badge/Google_Colab-1B1B1F?style=for-the-badge&logo=googlecolab&logoColor=F97316" alt="Google_Colab" /> <img src="https://img.shields.io/badge/NumPy-1B1B1F?style=for-the-badge&logo=numpy&logoColor=F97316" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-1B1B1F?style=for-the-badge&logo=pandas&logoColor=F97316" alt="Pandas" /> <img src="https://img.shields.io/badge/Keras-1B1B1F?style=for-the-badge&logo=keras&logoColor=F97316" alt="Keras" /> <img src="https://img.shields.io/badge/Hugging_Face-1B1B1F?style=for-the-badge&logo=huggingface&logoColor=F97316" alt="Hugging_Face" /> <img src="https://img.shields.io/badge/Ollama-1B1B1F?style=for-the-badge&logo=ollama&logoColor=F97316" alt="Ollama" />
+ 
 ### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,figma,vercel&theme=dark" />
-
+ 
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel&theme=dark" alt="git,github,vscode,postman,figma,vercel" />
 </div>
-
 ---
 
 ## 📊 GitHub Analytics
