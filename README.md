@@ -157,7 +157,7 @@ Technologies and tools I use to design, develop, and deploy applications.
 
 ### Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,java,spring,python,django&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django&theme=dark" />
 
 ### Databases
 
@@ -185,11 +185,15 @@ Technologies and tools I use to design, develop, and deploy applications.
 
 <br/><br/>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=JamolkhonMallaev&theme=tokyonight&hide_border=true&background=080E1C&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA" alt="GitHub contribution streak"/>
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=JamolkhonMallaev&theme=tokyonight&hide_border=true&background=080E1C&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA" alt="GitHub contribution streak"/>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=JamolkhonMallaev&bg_color=080E1C&color=93C5FD&line=3B82F6&point=FFFFFF&area=true&area_color=1D4ED8&hide_border=true&radius=10" alt="GitHub contribution graph"/>
+<img
+  width="75%"
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JamolkhonMallaev&bg_color=080E1C&color=93C5FD&line=3B82F6&point=FFFFFF&area=true&area_color=1D4ED8&hide_border=true&radius=10"
+  alt="Jamolkhon's GitHub Activity Graph"
+/>
 
 </div>
 
@@ -214,10 +218,10 @@ I'm always interested in connecting with developers, collaborating on interestin
 <a href="https://github.com/jamolkhon06">
 <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/">
+<a href="[https://www.linkedin.com/](https://www.linkedin.com/in/jamolxon-mallayev-a6696635)">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://portfolio-by-jamolkhon-1.netlify.app">
+<a href="https://portfolio-by-jamolkhon.netlify.app">
 <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
