@@ -124,32 +124,89 @@ My interests go beyond frontend development. I particularly enjoy designing back
 
 ## 🛠️ Technology Stack
  
-Technologies and tools I use to design, develop, and deploy applications.
- 
-<div align="center">
-### Frontend Development
- 
-<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,tailwind,bootstrap,materialui,redux&theme=dark" alt="html,css,sass,js,ts,react,nextjs,tailwind,bootstrap,materialui,redux" />
-### Backend Development
- 
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,flask,fastapi&theme=dark" alt="nodejs,express,nestjs,python,django,flask,fastapi" />
-### Databases
- 
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,oracle&theme=dark" alt="mongodb,postgres,mysql,oracle" />
-### DevOps Engineering
- 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,bash,grafana&theme=dark" alt="docker,kubernetes,linux,nginx,bash,grafana" />
-<img src="https://img.shields.io/badge/Apache-1B1B1F?style=for-the-badge&logo=apache&logoColor=F97316" alt="Apache" /> <img src="https://img.shields.io/badge/PM2-1B1B1F?style=for-the-badge&logo=pm2&logoColor=F97316" alt="PM2" />
- 
-### AI Engineering
- 
-<img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" alt="pytorch,opencv" />
-<img src="https://img.shields.io/badge/Google_Colab-1B1B1F?style=for-the-badge&logo=googlecolab&logoColor=F97316" alt="Google_Colab" /> <img src="https://img.shields.io/badge/NumPy-1B1B1F?style=for-the-badge&logo=numpy&logoColor=F97316" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-1B1B1F?style=for-the-badge&logo=pandas&logoColor=F97316" alt="Pandas" /> <img src="https://img.shields.io/badge/Keras-1B1B1F?style=for-the-badge&logo=keras&logoColor=F97316" alt="Keras" /> <img src="https://img.shields.io/badge/Hugging_Face-1B1B1F?style=for-the-badge&logo=huggingface&logoColor=F97316" alt="Hugging_Face" /> <img src="https://img.shields.io/badge/Ollama-1B1B1F?style=for-the-badge&logo=ollama&logoColor=F97316" alt="Ollama" />
- 
-### Tools & Platforms
- 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel&theme=dark" alt="git,github,vscode,postman,figma,vercel" />
-</div>
+<p align="center"><i>Technologies and tools I use to design, develop, and deploy applications.</i></p>
+<table align="center" width="100%">
+<tr>
+<td width="50%" valign="top">
+<h4>🎨 Frontend</h4>
+<p>
+<img src="https://img.shields.io/badge/HTML5-1B1B1F?style=flat-square&logo=html5&logoColor=F97316" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1B1B1F?style=flat-square&logo=css3&logoColor=F97316" alt="CSS3" />
+<img src="https://img.shields.io/badge/Sass-1B1B1F?style=flat-square&logo=sass&logoColor=F97316" alt="Sass" />
+<img src="https://img.shields.io/badge/JavaScript-1B1B1F?style=flat-square&logo=javascript&logoColor=F97316" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-1B1B1F?style=flat-square&logo=typescript&logoColor=F97316" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-1B1B1F?style=flat-square&logo=react&logoColor=F97316" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-1B1B1F?style=flat-square&logo=nextdotjs&logoColor=F97316" alt="Next.js" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-1B1B1F?style=flat-square&logo=tailwindcss&logoColor=F97316" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Bootstrap-1B1B1F?style=flat-square&logo=bootstrap&logoColor=F97316" alt="Bootstrap" />
+<img src="https://img.shields.io/badge/Material_UI-1B1B1F?style=flat-square&logo=mui&logoColor=F97316" alt="Material UI" />
+<img src="https://img.shields.io/badge/Redux-1B1B1F?style=flat-square&logo=redux&logoColor=F97316" alt="Redux" />
+</p>
+</td>
+<td width="50%" valign="top">
+<h4>⚙️ Backend</h4>
+<p>
+<img src="https://img.shields.io/badge/Node.js-1B1B1F?style=flat-square&logo=nodedotjs&logoColor=F97316" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-1B1B1F?style=flat-square&logo=express&logoColor=F97316" alt="Express" />
+<img src="https://img.shields.io/badge/NestJS-1B1B1F?style=flat-square&logo=nestjs&logoColor=F97316" alt="NestJS" />
+<img src="https://img.shields.io/badge/Python-1B1B1F?style=flat-square&logo=python&logoColor=F97316" alt="Python" />
+<img src="https://img.shields.io/badge/Django-1B1B1F?style=flat-square&logo=django&logoColor=F97316" alt="Django" />
+<img src="https://img.shields.io/badge/Flask-1B1B1F?style=flat-square&logo=flask&logoColor=F97316" alt="Flask" />
+<img src="https://img.shields.io/badge/FastAPI-1B1B1F?style=flat-square&logo=fastapi&logoColor=F97316" alt="FastAPI" />
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>🗄️ Databases</h4>
+<p>
+<img src="https://img.shields.io/badge/MongoDB-1B1B1F?style=flat-square&logo=mongodb&logoColor=F97316" alt="MongoDB" />
+<img src="https://img.shields.io/badge/PostgreSQL-1B1B1F?style=flat-square&logo=postgresql&logoColor=F97316" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MySQL-1B1B1F?style=flat-square&logo=mysql&logoColor=F97316" alt="MySQL" />
+<img src="https://img.shields.io/badge/Oracle-1B1B1F?style=flat-square&logo=oracle&logoColor=F97316" alt="Oracle" />
+</p>
+</td>
+<td width="50%" valign="top">
+<h4>🚢 DevOps</h4>
+<p>
+<img src="https://img.shields.io/badge/Docker-1B1B1F?style=flat-square&logo=docker&logoColor=F97316" alt="Docker" />
+<img src="https://img.shields.io/badge/Kubernetes-1B1B1F?style=flat-square&logo=kubernetes&logoColor=F97316" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/Linux-1B1B1F?style=flat-square&logo=linux&logoColor=F97316" alt="Linux" />
+<img src="https://img.shields.io/badge/Nginx-1B1B1F?style=flat-square&logo=nginx&logoColor=F97316" alt="Nginx" />
+<img src="https://img.shields.io/badge/Apache-1B1B1F?style=flat-square&logo=apache&logoColor=F97316" alt="Apache" />
+<img src="https://img.shields.io/badge/PM2-1B1B1F?style=flat-square&logo=pm2&logoColor=F97316" alt="PM2" />
+<img src="https://img.shields.io/badge/Bash-1B1B1F?style=flat-square&logo=gnubash&logoColor=F97316" alt="Bash" />
+<img src="https://img.shields.io/badge/Grafana-1B1B1F?style=flat-square&logo=grafana&logoColor=F97316" alt="Grafana" />
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>🧠 AI Engineering</h4>
+<p>
+<img src="https://img.shields.io/badge/PyTorch-1B1B1F?style=flat-square&logo=pytorch&logoColor=F97316" alt="PyTorch" />
+<img src="https://img.shields.io/badge/OpenCV-1B1B1F?style=flat-square&logo=opencv&logoColor=F97316" alt="OpenCV" />
+<img src="https://img.shields.io/badge/Google_Colab-1B1B1F?style=flat-square&logo=googlecolab&logoColor=F97316" alt="Google Colab" />
+<img src="https://img.shields.io/badge/NumPy-1B1B1F?style=flat-square&logo=numpy&logoColor=F97316" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-1B1B1F?style=flat-square&logo=pandas&logoColor=F97316" alt="Pandas" />
+<img src="https://img.shields.io/badge/Keras-1B1B1F?style=flat-square&logo=keras&logoColor=F97316" alt="Keras" />
+<img src="https://img.shields.io/badge/Hugging_Face-1B1B1F?style=flat-square&logo=huggingface&logoColor=F97316" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/Ollama-1B1B1F?style=flat-square&logo=ollama&logoColor=F97316" alt="Ollama" />
+</p>
+</td>
+<td width="50%" valign="top">
+<h4>🧰 Tools</h4>
+<p>
+<img src="https://img.shields.io/badge/Git-1B1B1F?style=flat-square&logo=git&logoColor=F97316" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-1B1B1F?style=flat-square&logo=github&logoColor=F97316" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS_Code-1B1B1F?style=flat-square" alt="VS Code" />
+<img src="https://img.shields.io/badge/Postman-1B1B1F?style=flat-square&logo=postman&logoColor=F97316" alt="Postman" />
+<img src="https://img.shields.io/badge/Figma-1B1B1F?style=flat-square&logo=figma&logoColor=F97316" alt="Figma" />
+<img src="https://img.shields.io/badge/Vercel-1B1B1F?style=flat-square&logo=vercel&logoColor=F97316" alt="Vercel" />
+</p>
+</td>
+</tr>
+</table>
 ---
 
 ## 📊 GitHub Analytics
