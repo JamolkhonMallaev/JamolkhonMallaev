@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=F97316&height=140&section=header&text=JAMOLKHON&fontColor=1B1B1F&fontSize=56&fontAlignY=55" alt="Jamolkhon - Full Stack Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=F97316&height=140&section=header&text=JAMOLKHON&fontColor=1B1B1F&fontSize=56&fontAlignY=55" alt="Jamolkhon - Software & AI Engineer" />
 
 <a href="https://github.com/JamolkhonMallaev">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=700&lines=Full-stack+developer;Turning+ideas+into+digital+products.;Building+modern+web+applications.;Designing+scalable+backend+systems.;Always+learning.+Always+building." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=700&lines=Software+and+AI+Engineer;Turning+ideas+into+digital+products.;Building+modern+web+applications.;Designing+scalable+backend+systems.;Always+learning.+Always+building." alt="Typing SVG" />
 </a>
 
 </div>
@@ -210,29 +210,25 @@ My interests go beyond frontend development. I particularly enjoy designing back
 ---
 
 ## 📊 GitHub Analytics
-
+ 
 <div align="center">
-
 <a href="https://github.com/JamolkhonMallaev">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=JamolkhonMallaev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080E1C&title_color=60A5FA&icon_color=3B82F6&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=JamolkhonMallaev&show_icons=true&hide_border=true&bg_color=18181B&title_color=F97316&icon_color=FB923C&text_color=E4E4E7&ring_color=F97316&rank_icon=github" alt="GitHub statistics"/>
 </a>
-
 <a href="https://github.com/JamolkhonMallaev">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JamolkhonMallaev&layout=compact&theme=tokyonight&hide_border=true&bg_color=080E1C&title_color=60A5FA&text_color=C9D1D9" alt="Most used languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JamolkhonMallaev&layout=compact&hide_border=true&bg_color=18181B&title_color=F97316&text_color=E4E4E7" alt="Most used languages"/>
 </a>
-
 <br/><br/>
-
-<img width="50%" src="https://github-readme-streak-stats.herokuapp.com/?user=JamolkhonMallaev&theme=tokyonight&hide_border=true&background=080E1C&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA" alt="GitHub contribution streak"/>
-
+ 
+<img width="50%" src="https://github-readme-streak-stats.herokuapp.com/?user=JamolkhonMallaev&hide_border=true&background=18181B&stroke=3F3F46&ring=F97316&fire=F97316&currStreakNum=FFFFFF&currStreakLabel=F97316&sideNums=F97316&sideLabels=FDBA74&dates=A1A1AA" alt="GitHub contribution streak"/>
 <br/><br/>
-
+ 
 <img
   width="75%"
-  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JamolkhonMallaev&bg_color=080E1C&color=93C5FD&line=3B82F6&point=FFFFFF&area=true&area_color=1D4ED8&hide_border=true&radius=10"
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JamolkhonMallaev&bg_color=18181B&color=FDBA74&line=F97316&point=FFFFFF&area=true&area_color=C2410C&hide_border=true&radius=10"
   alt="Jamolkhon's GitHub Activity Graph"
 />
-
+ 
 </div>
 
 ---
@@ -258,7 +254,7 @@ I'm always interested in connecting with developers, collaborating on interestin
 <a href="https://www.linkedin.com/in/jamolxon-mallayev-a66966358/">
 <img src="https://img.shields.io/badge/LinkedIn-F97316?style=for-the-badge&logo=linkedin&logoColor=1B1B1F" alt="LinkedIn" />
 </a>
-<a href="https://portfolio-by-jamolkhon-1.netlify.app">
+<a href="https://portfolio-by-jamolkhon.netlify.app">
 <img src="https://img.shields.io/badge/Portfolio-1B1B1F?style=for-the-badge&logo=vercel&logoColor=F97316" alt="Portfolio" />
 </a>
 <br/><br/>
